@@ -13,7 +13,7 @@
 [![TensorFlow](https://img.shields.io/badge/TENSORFLOW-LIFE%20DETECTION-0d1017?style=for-the-badge&labelColor=d4a843&logo=tensorflow&logoColor=0d1017)](https://www.tensorflow.org/)
 [![Nav2](https://img.shields.io/badge/NAV2-SLAM%20%26%20AUTONOMY-0d1017?style=for-the-badge&labelColor=d4a843&logo=ros&logoColor=0d1017)](https://navigation.ros.org/)
 [![MQTT](https://img.shields.io/badge/MQTT-WEBSOCKETS%20HUD-0d1017?style=for-the-badge&labelColor=d4a843&logo=eclipsemosquitto&logoColor=0d1017)](https://mosquitto.org/)
-[![Portfolio](https://img.shields.io/badge/THE%20VAULT-BASSEL1000-0d1017?style=for-the-badge&labelColor=d4a843&logo=google-chrome&logoColor=0d1017)](https://bassel1000.github.io/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-BASSEL1000.GITHUB.IO-0d1017?style=for-the-badge&labelColor=d4a843&logo=google-chrome&logoColor=0d1017)](https://bassel1000.github.io/)
 
 <br />
 
