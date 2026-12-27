@@ -1,27 +1,51 @@
-<p align="center">
-  <img src="assets/phoenix_logo_fire.svg" alt="Phoenix Robot Logo" width="220" />
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg" />
+  <img alt="Phoenix Robot — Neo-Pharaonic Cyber-Cartouche" src="./.github/assets/banner-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+[![ROS 2](https://img.shields.io/badge/ROS%202-HUMBLE%20%7C%20JAZZY-0d1017?style=for-the-badge&labelColor=d4a843&logo=ros&logoColor=0d1017)](https://docs.ros.org/en/humble/)
+[![PyTorch](https://img.shields.io/badge/PYTORCH-FLAME%20CNN-0d1017?style=for-the-badge&labelColor=d4a843&logo=pytorch&logoColor=0d1017)](https://pytorch.org/)
+[![TensorFlow](https://img.shields.io/badge/TENSORFLOW-LIFE%20DETECTION-0d1017?style=for-the-badge&labelColor=d4a843&logo=tensorflow&logoColor=0d1017)](https://www.tensorflow.org/)
+[![Nav2](https://img.shields.io/badge/NAV2-SLAM%20%26%20AUTONOMY-0d1017?style=for-the-badge&labelColor=d4a843&logo=ros&logoColor=0d1017)](https://navigation.ros.org/)
+[![MQTT](https://img.shields.io/badge/MQTT-WEBSOCKETS%20HUD-0d1017?style=for-the-badge&labelColor=d4a843&logo=eclipsemosquitto&logoColor=0d1017)](https://mosquitto.org/)
+[![Portfolio](https://img.shields.io/badge/THE%20VAULT-BASSEL1000-0d1017?style=for-the-badge&labelColor=d4a843&logo=google-chrome&logoColor=0d1017)](https://bassel1000.github.io/)
+
+<br />
+
+> *Autonomous AI fire-seeking, hazard assessment, and precision suppression mobile robot — bridging off-board neural perception, on-board ROS 2 SLAM, and real-time tactical operator control.*
+
+<p>
+  <a href="#-overview"><b>Overview</b></a> ·
+  <a href="#-mission-demonstration"><b>Demonstration</b></a> ·
+  <a href="#-key-capabilities"><b>Capabilities</b></a> ·
+  <a href="#-system-architecture"><b>Architecture</b></a> ·
+  <a href="#-technical-specifications"><b>Specs</b></a> ·
+  <a href="#-quickstart-guide"><b>Quickstart</b></a> ·
+  <a href="#-technical-documentation"><b>Docs</b></a>
 </p>
 
-<h1 align="center">PHOENIX ROBOT</h1>
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
+  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
+
+## 🏛️ Overview
 
 <p align="center">
-  <strong>Autonomous AI Fire-Seeking, Hazard Assessment & Precision Suppression Mobile Robot</strong>
+  <img src="assets/phoenix_logo_fire.svg" alt="Phoenix Robot Logo" width="170" />
 </p>
 
-<p align="center">
-  <a href="https://docs.ros.org/en/humble/"><img src="https://img.shields.io/badge/ROS%202-Humble%20%7C%20Jazzy-22314E.svg?logo=ros&logoColor=white" alt="ROS 2"></a>
-  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-Flame%20CNN-EE4C2C.svg?logo=pytorch&logoColor=white" alt="PyTorch"></a>
-  <a href="https://www.tensorflow.org/"><img src="https://img.shields.io/badge/TensorFlow-Life%20Detection-FF6F00.svg?logo=tensorflow&logoColor=white" alt="TensorFlow"></a>
-  <a href="https://navigation.ros.org/"><img src="https://img.shields.io/badge/Nav2-Autonomous%20Navigation-326CE5.svg" alt="Nav2"></a>
-  <a href="https://mosquitto.org/"><img src="https://img.shields.io/badge/MQTT-WebSockets%20HUD-3C5280.svg?logo=eclipse-mosquitto&logoColor=white" alt="MQTT"></a>
-  <a href="https://www.ksiu.edu.eg/"><img src="https://img.shields.io/badge/KSIU-Graduation%20Project-008080.svg" alt="KSIU"></a>
-</p>
-
----
-
-## 🌟 Product Overview
-
-**Phoenix** is an enterprise-grade autonomous emergency response robot engineered to detect, locate, and suppress indoor fire hazards while conducting real-time search-and-rescue casualty assessment. 
+**Phoenix** is an enterprise-grade autonomous emergency response robot engineered to detect, locate, and suppress indoor fire hazards while conducting real-time search-and-rescue casualty assessment *(8th Place, Egypt AI & IoT 2026)*.
 
 Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation & SLAM Edge Computer**, and a browser-based **Cybernetic Operator Command Center**, Phoenix bridges the gap between fully autonomous hazard seeking and fail-safe human-in-the-loop tactical intervention.
 
@@ -29,7 +53,13 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
   <img src="assets/Phoenix_Overview.png" width="600" alt="Phoenix Robot Physical System Overview" />
 </p>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
+  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
 
 ## 🎬 Mission Demonstration
 
@@ -46,9 +76,15 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
 
 > 📹 **Demonstration Highlights:** Full autonomous emergency response sequence — featuring real-time AI flame detection, fallen casualty localization, dynamic Nav2 obstacle avoidance with RF2O odometry, and 2-DOF precision suppression.
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
+  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
 
-## 🚀 Key Capabilities
+## ⚡ Key Capabilities
 
 ### 🔥 AI Fire & Flame Seeking
 * **Custom PyTorch Deep Learning Classifier:** Real-time flame recognition resistant to smoke and environmental light shifts.
@@ -74,9 +110,15 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
 * **Instant Mode Switching:** Effortlessly switch between full **Autonomous Mode** and low-latency **Manual Override**.
 * **Zero-Install Client:** Powered by MQTT over WebSockets (`ws://<PI_IP>:9001/mqtt`), running in any modern desktop or mobile browser.
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
+  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
 
-## 🏗️ High-Level System Architecture
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart LR
@@ -101,13 +143,19 @@ flowchart LR
     TRANSFORM -- "Target Coordinates" --> BROKER
     BROKER --> ROS_STACK
     ROS_STACK --> DRIVERS
-    
+
     HUD <== "WebSockets Telemetry & Control" ==> BROKER
     FLASK -. "Surveillance Feed" .-> HUD
     PICAM -. "FPV Pilot Feed" .-> HUD
 ```
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
+  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
 
 ## ⚙️ Technical Specifications
 
@@ -115,19 +163,17 @@ flowchart LR
 | :--- | :--- |
 | **Chassis Dimensions** | $465\text{ mm (L)} \times 355\text{ mm (W)} \times 200\text{ mm (H)}$ |
 | **Total Weight** | $\approx 5.4\text{ kg}$ (Including batteries and suppression reservoir) |
-| **Drive Configuration**| 4-Wheel Skid-Steer / Differential Drive |
+| **Drive Configuration** | 4-Wheel Skid-Steer / Differential Drive |
 | **Locomotion Motors** | 4x 12V DC High-Torque Gear Motors ($300\text{ RPM}$) driven by 2x BTS7960 ($43\text{A}$) |
 | **Edge Compute** | Raspberry Pi 4 Model B (4GB / 8GB RAM, Quad-Core Cortex-A72 @ 1.5GHz) |
 | **LiDAR Sensor** | Okdo LD06 TOF (360° scanning, $12\text{ m}$ radius, $4500\text{ Hz}$ sample frequency) |
 | **Visual Sensors** | Robot Pi Camera (FPV) + TP-Link Tapo C200 1080p (Surveillance & AI tracking) |
 | **Suppression Pump** | 24V DC High-Pressure Diaphragm Pump (Self-Priming) |
 | **Gimbal Turret** | 2-DOF ($360^\circ$ Continuous Yaw + $180^\circ$ Positional Pitch) |
-| **Power Distribution**| 12V Li-ion (Drive Motors) + 24V Li-ion (Pump) + 5V/3A UBEC (Edge Logic) |
+| **Power Distribution** | 12V Li-ion (Drive Motors) + 24V Li-ion (Pump) + 5V/3A UBEC (Edge Logic) |
 | **Software Stack** | ROS 2 (Humble/Jazzy), PyTorch, TensorFlow, OpenCV, Paho MQTT, Flask |
 
----
-
-## 🚒 Mission Workflow
+### 🚒 Mission Workflow
 
 ```
 [ 1. AI Hazard Detection ]  ──►  Overhead camera detects flame centroid & checks for casualties
@@ -143,9 +189,15 @@ flowchart LR
 [ 6. Precision Extinguish ] ──►  Operator directs pan-tilt turret and triggers 24V suppression spray
 ```
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
+  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
 
-## ⚡ Quickstart Guide
+## 🚀 Quickstart Guide
 
 ### 1. Build Edge Workspace (Raspberry Pi 4)
 ```bash
@@ -228,9 +280,15 @@ python Vision.py
 3. Click **⚡ CONNECT TO BROKER**.
 4. Switch to **MANUAL** mode to drive via D-Pad, test water suppression, or direct the nozzle.
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
+  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
 
-## 📚 Technical Documentation Index
+## 📚 Technical Documentation
 
 For deep architectural analyses, math models, and hardware references, explore the dedicated documentation modules:
 
@@ -247,21 +305,35 @@ For deep architectural analyses, math models, and hardware references, explore t
 | 🎨 [Brand Identity & Design System](docs/theme.md) | Cybernetic Ember color palette, tokens, logo variations, and UI styling |
 | 💻 [Useful CLI Commands](docs/useful_commands.md) | Hardware diagnostics, topic echo, and selective package build commands |
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
+  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
 
 ## 👥 Project Team & Acknowledgments
 
-Developed as the Senior Graduation Capstone Project (**IRFFLD - Intelligent Robot for Fire Fighting and Life Detection**) at **King Salman International University (KSIU)**.
+Developed as the Senior Graduation Capstone Project (**IRFFLD — Intelligent Robot for Fire Fighting and Life Detection**) at **King Salman International University (KSIU)**.
 
-### Team AMBERS:
-* **Bassel Elbahnasy** (Lead Robotics & AI Engineering)
+**Team AMBERS:**
+* **Bassel Elbahnasy** — Lead Robotics & AI Engineering
 * **Amin**
 * **Ebrahim**
 * **Hamsa**
 * **Yousef ElSaket**
 
----
+<br />
 
-<p align="center">
-  <sub>Built with passion for emergency robotics and autonomous life-saving systems.</sub>
-</p>
+<div align="center">
+
+<a href="https://bassel1000.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg" />
+    <img alt="The Vault · Crafted in Egypt · bassel1000.github.io" src="./.github/assets/footer-dark.svg" width="100%" />
+  </picture>
+</a>
+
+</div>

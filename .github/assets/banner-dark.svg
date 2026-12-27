@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="PHOENIX ROBOT — Neo-Pharaonic Cyber-Cartouche">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07080c"/>
+      <stop offset="50%" stop-color="#0d1017"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e7624"/>
+      <stop offset="30%" stop-color="#e5be62"/>
+      <stop offset="50%" stop-color="#f7df9c"/>
+      <stop offset="70%" stop-color="#d4a843"/>
+      <stop offset="100%" stop-color="#8c671d"/>
+    </linearGradient>
+    <linearGradient id="goldFade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#d4a843" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d4a843" stop-opacity="0.20"/>
+      <stop offset="65%" stop-color="#d4a843" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#07080c" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .kicker { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', monospace; font-size: 9.5px; letter-spacing: 3.2px; fill: #d4a843; opacity: 0.85; }
+      .title { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 30px; letter-spacing: 6.0px; fill: url(#goldGrad); }
+      .sub { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', monospace; font-size: 10.5px; letter-spacing: 1.9px; fill: #e7e5e4; opacity: 0.88; }
+      .meta { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 9.5px; letter-spacing: 2.2px; fill: #d4a843; opacity: 0.72; }
+      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
+      .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
+      .trace { stroke-dasharray: 8 160; animation: flow 5s linear infinite; }
+      .traceRev { stroke-dasharray: 8 160; animation: flowRev 5s linear infinite; }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes flow {
+        0% { stroke-dashoffset: 168; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes flowRev {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 168; }
+      }
+    </style>
+  </defs>
+
+  <!-- Base Obsidian Canvas -->
+  <rect width="900" height="220" rx="16" fill="url(#bgDark)" stroke="#3a2f1d" stroke-width="1.5"/>
+
+  <!-- Subtle Horizon Pyramid Geometry -->
+  <polygon points="450,18 580,218 320,218" fill="url(#goldFade)" opacity="0.22"/>
+  <polygon points="195,105 295,218 95,218" fill="url(#goldFade)" opacity="0.13"/>
+  <polygon points="705,105 805,218 605,218" fill="url(#goldFade)" opacity="0.13"/>
+  <circle cx="450" cy="110" r="145" fill="url(#sunGlow)"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#d4a843" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="55" x2="900" y2="55"/>
+    <line x1="0" y1="165" x2="900" y2="165"/>
+    <line x1="130" y1="0" x2="130" y2="220"/>
+    <line x1="770" y1="0" x2="770" y2="220"/>
+  </g>
+
+  <!-- Left Circuit Wing -->
+  <g fill="none" stroke="#d4a843" stroke-width="1.2" stroke-opacity="0.35">
+    <path d="M 34 110 L 98 110 L 118 90 L 160 90"/>
+    <path d="M 54 78 L 94 78 L 110 62 L 164 62"/>
+    <path d="M 54 142 L 94 142 L 110 158 L 164 158"/>
+  </g>
+  <g fill="none" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round">
+    <path class="trace" d="M 34 110 L 98 110 L 118 90 L 160 90"/>
+    <path class="traceRev" d="M 54 142 L 94 142 L 110 158 L 164 158"/>
+  </g>
+  <circle class="pulse" cx="34" cy="110" r="3.2" fill="#f7df9c"/>
+  <circle class="pulseDelay" cx="54" cy="78" r="2.6" fill="#d4a843"/>
+  <circle class="pulse" cx="54" cy="142" r="2.6" fill="#d4a843"/>
+
+  <!-- Right Circuit Wing -->
+  <g fill="none" stroke="#d4a843" stroke-width="1.2" stroke-opacity="0.35">
+    <path d="M 866 110 L 802 110 L 782 90 L 740 90"/>
+    <path d="M 846 78 L 806 78 L 790 62 L 736 62"/>
+    <path d="M 846 142 L 806 142 L 790 158 L 736 158"/>
+  </g>
+  <g fill="none" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round">
+    <path class="trace" d="M 866 110 L 802 110 L 782 90 L 740 90"/>
+    <path class="traceRev" d="M 846 142 L 806 142 L 790 158 L 736 158"/>
+  </g>
+  <circle class="pulseDelay" cx="866" cy="110" r="3.2" fill="#f7df9c"/>
+  <circle class="pulse" cx="846" cy="78" r="2.6" fill="#d4a843"/>
+  <circle class="pulseDelay" cx="846" cy="142" r="2.6" fill="#d4a843"/>
+
+  <!-- Central Cyber-Cartouche Frame -->
+  <rect x="160" y="30" width="580" height="160" rx="80" fill="#090b10" fill-opacity="0.90" stroke="url(#goldGrad)" stroke-width="2"/>
+  <rect x="168" y="38" width="564" height="144" rx="72" fill="none" stroke="#d4a843" stroke-opacity="0.32" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="748" y1="70" x2="748" y2="150" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+  <line x1="152" y1="70" x2="152" y2="150" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Top Register Strip & Micro-Decoration -->
+  <text x="450" y="61" text-anchor="middle" class="kicker">REGISTER I · SILICON &amp; EDGE</text>
+  <polygon points="450,69 455,75 450,81 445,75" fill="#d4a843"/>
+  <line x1="355" y1="75" x2="438" y2="75" stroke="#d4a843" stroke-opacity="0.38" stroke-width="1"/>
+  <line x1="462" y1="75" x2="545" y2="75" stroke="#d4a843" stroke-opacity="0.38" stroke-width="1"/>
+
+  <!-- Main Typography -->
+  <text x="450" y="114" text-anchor="middle" class="title">PHOENIX ROBOT</text>
+  <text x="450" y="140" text-anchor="middle" class="sub">AUTONOMOUS FIRE-SEEKING &amp; SUPPRESSION ROBOT</text>
+  <text x="450" y="165" text-anchor="middle" class="meta">ROS 2  //  PYTORCH  //  NAV2 SLAM  //  BASSEL-1000</text>
+
+  <!-- Corner Brackets -->
+  <g stroke="#d4a843" stroke-opacity="0.6" stroke-width="1.5" fill="none">
+    <path d="M 16 32 L 16 16 L 32 16"/>
+    <path d="M 868 16 L 884 16 L 884 32"/>
+    <path d="M 16 188 L 16 204 L 32 204"/>
+    <path d="M 868 204 L 884 204 L 884 188"/>
+  </g>
+</svg>

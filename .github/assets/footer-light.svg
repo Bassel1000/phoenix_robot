@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 96" width="900" height="96" role="img" aria-label="Pharaonic Horizon Footer — Crafted by Bassel Elbahnasy">
+  <defs>
+    <linearGradient id="horizonLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbf8f1"/>
+      <stop offset="100%" stop-color="#efe6d5"/>
+    </linearGradient>
+    <linearGradient id="bronzeHorizon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b88214" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#b88214" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#b88214" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .foot { font-family: ui-monospace, 'Cascadia Code', monospace; font-size: 10px; letter-spacing: 3.2px; fill: #8a5d0b; }
+    </style>
+  </defs>
+  <rect width="900" height="96" rx="12" fill="url(#horizonLight)" stroke="#d9ccb4" stroke-width="1"/>
+  <!-- Sun Disc -->
+  <circle cx="450" cy="48" r="24" fill="#b88214" opacity="0.14"/>
+  <circle cx="450" cy="48" r="13" fill="none" stroke="#9e6d0e" stroke-width="1.2" opacity="0.65"/>
+  <!-- Pyramid Silhouettes -->
+  <polygon points="355,68 405,22 455,68" fill="#f6f1e7" stroke="#b88214" stroke-opacity="0.45" stroke-width="1"/>
+  <polygon points="445,68 495,22 545,68" fill="#f6f1e7" stroke="#b88214" stroke-opacity="0.45" stroke-width="1"/>
+  <polygon points="405,68 450,28 495,68" fill="#fbf8f1" stroke="#9e6d0e" stroke-opacity="0.75" stroke-width="1.2"/>
+  <!-- Horizon Line -->
+  <line x1="60" y1="68" x2="840" y2="68" stroke="url(#bronzeHorizon)" stroke-width="1.2"/>
+  <text x="450" y="86" text-anchor="middle" class="foot">THE VAULT  ·  CRAFTED IN EGYPT  ·  BASSEL1000.GITHUB.IO</text>
+</svg>
