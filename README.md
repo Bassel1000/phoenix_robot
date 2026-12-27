@@ -13,8 +13,6 @@
 [![TensorFlow](https://img.shields.io/badge/TENSORFLOW-LIFE%20DETECTION-0d1017?style=for-the-badge&labelColor=d4a843&logo=tensorflow&logoColor=0d1017)](https://www.tensorflow.org/)
 [![Nav2](https://img.shields.io/badge/NAV2-SLAM%20%26%20AUTONOMY-0d1017?style=for-the-badge&labelColor=d4a843&logo=ros&logoColor=0d1017)](https://navigation.ros.org/)
 [![MQTT](https://img.shields.io/badge/MQTT-WEBSOCKETS%20HUD-0d1017?style=for-the-badge&labelColor=d4a843&logo=eclipsemosquitto&logoColor=0d1017)](https://mosquitto.org/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-BASSEL1000.GITHUB.IO-0d1017?style=for-the-badge&labelColor=d4a843&logo=google-chrome&logoColor=0d1017)](https://bassel1000.github.io/)
-
 <br />
 
 <picture>
@@ -327,12 +325,10 @@ Developed as the Senior Graduation Capstone Project (**IRFFLD — Intelligent Ro
 
 <div align="center">
 
-<a href="https://bassel1000.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=3" />
-    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=3" />
-    <img alt="The Vault · Crafted in Egypt · bassel1000.github.io" src="./.github/assets/footer-dark.svg?v=3" width="100%" />
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=4" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=4" />
+    <img alt="Crafted in Egypt" src="./.github/assets/footer-dark.svg?v=4" width="100%" />
   </picture>
-</a>
 
 </div>
