@@ -17,29 +17,33 @@
 
 <br />
 
-> *Autonomous AI fire-seeking, hazard assessment, and precision suppression mobile robot — bridging off-board neural perception, on-board ROS 2 SLAM, and real-time tactical operator control.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg" />
+  <img alt="Autonomous AI fire-seeking, hazard assessment, and precision suppression mobile robot" src="./.github/assets/plaque-dark.svg" width="100%" />
+</picture>
 
 <p>
-  <a href="#-overview"><b>Overview</b></a> ·
-  <a href="#-mission-demonstration"><b>Demonstration</b></a> ·
-  <a href="#-key-capabilities"><b>Capabilities</b></a> ·
-  <a href="#-system-architecture"><b>Architecture</b></a> ·
-  <a href="#-technical-specifications"><b>Specs</b></a> ·
-  <a href="#-quickstart-guide"><b>Quickstart</b></a> ·
-  <a href="#-technical-documentation"><b>Docs</b></a>
+  <a href="#overview"><b>I · Overview</b></a> ·
+  <a href="#demo"><b>II · Demo</b></a> ·
+  <a href="#capabilities"><b>III · Capabilities</b></a> ·
+  <a href="#architecture"><b>IV · Architecture</b></a> ·
+  <a href="#specs"><b>V · Specs</b></a> ·
+  <a href="#quickstart"><b>VI · Quickstart</b></a> ·
+  <a href="#docs"><b>VII · Docs</b></a> ·
+  <a href="#team"><b>VIII · Team</b></a>
 </p>
 
 </div>
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
-  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
+<br />
 
-## 🏛️ Overview
+<a id="overview"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-overview-light.svg" />
+  <img alt="I · Overview" src="./.github/assets/sec-overview-dark.svg" width="100%" />
+</picture>
 
 <p align="center">
   <img src="assets/phoenix_logo_fire.svg" alt="Phoenix Robot Logo" width="170" />
@@ -53,15 +57,14 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
   <img src="assets/Phoenix_Overview.png" width="600" alt="Phoenix Robot Physical System Overview" />
 </p>
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
-  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
+<br />
 
-## 🎬 Mission Demonstration
+<a id="demo"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-demo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-demo-light.svg" />
+  <img alt="II · Mission Demonstration" src="./.github/assets/sec-demo-dark.svg" width="100%" />
+</picture>
 
 <p align="center">
   <video src="assets/Phoenix_Demo.mp4" controls="controls" width="100%" style="max-width: 800px; border-radius: 8px;">
@@ -74,17 +77,17 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
   <a href="assets/Phoenix_Demo.mp4">▶️ <strong>Watch Full Phoenix Demonstration Video (Phoenix_Demo.mp4)</strong></a>
 </p>
 
-> 📹 **Demonstration Highlights:** Full autonomous emergency response sequence — featuring real-time AI flame detection, fallen casualty localization, dynamic Nav2 obstacle avoidance with RF2O odometry, and 2-DOF precision suppression.
+> [!NOTE]
+> **Demonstration Highlights:** Full autonomous emergency response sequence — featuring real-time AI flame detection, fallen casualty localization, dynamic Nav2 obstacle avoidance with RF2O odometry, and 2-DOF precision suppression.
 
-<div align="center">
+<br />
+
+<a id="capabilities"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
-  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-capabilities-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-capabilities-light.svg" />
+  <img alt="III · Key Capabilities" src="./.github/assets/sec-capabilities-dark.svg" width="100%" />
 </picture>
-</div>
-
-## ⚡ Key Capabilities
 
 ### 🔥 AI Fire & Flame Seeking
 * **Custom PyTorch Deep Learning Classifier:** Real-time flame recognition resistant to smoke and environmental light shifts.
@@ -110,15 +113,14 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
 * **Instant Mode Switching:** Effortlessly switch between full **Autonomous Mode** and low-latency **Manual Override**.
 * **Zero-Install Client:** Powered by MQTT over WebSockets (`ws://<PI_IP>:9001/mqtt`), running in any modern desktop or mobile browser.
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
-  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
+<br />
 
-## 🏗️ System Architecture
+<a id="architecture"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-architecture-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-architecture-light.svg" />
+  <img alt="IV · System Architecture" src="./.github/assets/sec-architecture-dark.svg" width="100%" />
+</picture>
 
 ```mermaid
 flowchart LR
@@ -149,15 +151,14 @@ flowchart LR
     PICAM -. "FPV Pilot Feed" .-> HUD
 ```
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
-  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
+<br />
 
-## ⚙️ Technical Specifications
+<a id="specs"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-specs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-specs-light.svg" />
+  <img alt="V · Technical Specifications & Workflow" src="./.github/assets/sec-specs-dark.svg" width="100%" />
+</picture>
 
 | Parameter | Specification |
 | :--- | :--- |
@@ -189,15 +190,14 @@ flowchart LR
 [ 6. Precision Extinguish ] ──►  Operator directs pan-tilt turret and triggers 24V suppression spray
 ```
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
-  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
+<br />
 
-## 🚀 Quickstart Guide
+<a id="quickstart"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-quickstart-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-quickstart-light.svg" />
+  <img alt="VI · Quickstart Guide" src="./.github/assets/sec-quickstart-dark.svg" width="100%" />
+</picture>
 
 ### 1. Build Edge Workspace (Raspberry Pi 4)
 ```bash
@@ -263,7 +263,8 @@ ros2 run tf2_tools view_frames
 ros2 topic echo /map --once
 ```
 
-> 📖 *For detailed step-by-step guidance including Mosquitto WebSocket setup and manual D-Pad driving instructions, see [docs/phoenix_run_guide.md](docs/phoenix_run_guide.md).*
+> [!TIP]
+> For detailed step-by-step guidance including Mosquitto WebSocket setup and manual D-Pad driving instructions, see [docs/phoenix_run_guide.md](docs/phoenix_run_guide.md).
 
 ### 3. Launch AI Vision Engine (Laptop / Workstation)
 ```bash
@@ -280,15 +281,14 @@ python Vision.py
 3. Click **⚡ CONNECT TO BROKER**.
 4. Switch to **MANUAL** mode to drive via D-Pad, test water suppression, or direct the nozzle.
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
-  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
+<br />
 
-## 📚 Technical Documentation
+<a id="docs"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-docs-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-docs-light.svg" />
+  <img alt="VII · Technical Documentation" src="./.github/assets/sec-docs-dark.svg" width="100%" />
+</picture>
 
 For deep architectural analyses, math models, and hardware references, explore the dedicated documentation modules:
 
@@ -305,15 +305,14 @@ For deep architectural analyses, math models, and hardware references, explore t
 | 🎨 [Brand Identity & Design System](docs/theme.md) | Cybernetic Ember color palette, tokens, logo variations, and UI styling |
 | 💻 [Useful CLI Commands](docs/useful_commands.md) | Hardware diagnostics, topic echo, and selective package build commands |
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/divider-light.svg" />
-  <img alt="" src="./.github/assets/divider-dark.svg" width="100%" />
-</picture>
-</div>
+<br />
 
-## 👥 Project Team & Acknowledgments
+<a id="team"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-team-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-team-light.svg" />
+  <img alt="VIII · Project Team & Acknowledgments" src="./.github/assets/sec-team-dark.svg" width="100%" />
+</picture>
 
 Developed as the Senior Graduation Capstone Project (**IRFFLD — Intelligent Robot for Fire Fighting and Life Detection**) at **King Salman International University (KSIU)**.
 
