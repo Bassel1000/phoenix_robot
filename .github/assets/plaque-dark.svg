@@ -9,14 +9,32 @@
     </linearGradient>
     <style>
       .copy { font-family: Georgia, 'Times New Roman', serif; font-style: italic; font-size: 13.5px; letter-spacing: 0.4px; fill: #e7e5e4; }
+      .pulse { animation: pulseGlow 3.2s ease-in-out infinite; }
+      .pulseDelay { animation: pulseGlow 3.2s ease-in-out 1.6s infinite; }
+      .glint { stroke-dasharray: 28 760; animation: glide 5.5s linear infinite; }
+      .glintRev { stroke-dasharray: 28 760; animation: glideRev 5.5s linear infinite; }
+      @keyframes pulseGlow {
+        0%, 100% { opacity: 0.35; }
+        50% { opacity: 1; }
+      }
+      @keyframes glide {
+        0% { stroke-dashoffset: 788; }
+        100% { stroke-dashoffset: 0; }
+      }
+      @keyframes glideRev {
+        0% { stroke-dashoffset: 0; }
+        100% { stroke-dashoffset: 788; }
+      }
     </style>
   </defs>
 
   <!-- Outer & Inner Designed Border -->
   <rect x="2" y="2" width="896" height="72" rx="12" fill="url(#plaqueBg)" stroke="#3a2f1d" stroke-width="1.2"/>
   <rect x="10" y="9" width="880" height="58" rx="8" fill="none" stroke="#d4a843" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="4 4"/>
-  <line x1="60" y1="2" x2="840" y2="2" stroke="url(#plaqueEdge)" stroke-width="1.6"/>
-  <line x1="60" y1="74" x2="840" y2="74" stroke="url(#plaqueEdge)" stroke-width="1.6"/>
+  <line x1="60" y1="2" x2="840" y2="2" stroke="url(#plaqueEdge)" stroke-width="1.5"/>
+  <line x1="60" y1="74" x2="840" y2="74" stroke="url(#plaqueEdge)" stroke-width="1.5"/>
+  <line class="glint" x1="60" y1="2" x2="840" y2="2" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round"/>
+  <line class="glintRev" x1="60" y1="74" x2="840" y2="74" stroke="#f7df9c" stroke-width="1.8" stroke-linecap="round"/>
 
   <!-- Left & Right Cartouche Corner Brackets -->
   <g stroke="#d4a843" stroke-width="1.6" fill="none" opacity="0.85">
@@ -26,9 +44,9 @@
     <path d="M 872 64 L 882 64 L 882 54"/>
   </g>
 
-  <!-- Flanking Diamonds -->
-  <polygon points="34,34 38,38 34,42 30,38" fill="#d4a843" opacity="0.8"/>
-  <polygon points="866,34 870,38 866,42 862,38" fill="#d4a843" opacity="0.8"/>
+  <!-- Pulsing Flanking Diamonds -->
+  <polygon class="pulse" points="34,34 38,38 34,42 30,38" fill="#f7df9c"/>
+  <polygon class="pulseDelay" points="866,34 870,38 866,42 862,38" fill="#f7df9c"/>
 
   <!-- Inscription Text -->
   <text x="450" y="31" text-anchor="middle" class="copy">Autonomous AI fire-seeking, hazard assessment, and precision suppression mobile</text>
