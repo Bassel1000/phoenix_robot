@@ -1,24 +1,24 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg?v=3" />
-  <img alt="Phoenix Robot — Neo-Pharaonic Cyber-Cartouche" src="./.github/assets/banner-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.svg?v=5" />
+  <img alt="Phoenix Robot — Neo-Pharaonic Cyber-Cartouche" src="./.github/assets/banner-dark.svg?v=5" width="100%" />
 </picture>
 
 <br />
 
-[![ROS 2](https://img.shields.io/badge/ROS%202-HUMBLE%20%7C%20JAZZY-0d1017?style=for-the-badge&labelColor=d4a843&logo=ros&logoColor=0d1017)](https://docs.ros.org/en/humble/)
-[![PyTorch](https://img.shields.io/badge/PYTORCH-FLAME%20CNN-0d1017?style=for-the-badge&labelColor=d4a843&logo=pytorch&logoColor=0d1017)](https://pytorch.org/)
-[![TensorFlow](https://img.shields.io/badge/TENSORFLOW-LIFE%20DETECTION-0d1017?style=for-the-badge&labelColor=d4a843&logo=tensorflow&logoColor=0d1017)](https://www.tensorflow.org/)
-[![Nav2](https://img.shields.io/badge/NAV2-SLAM%20%26%20AUTONOMY-0d1017?style=for-the-badge&labelColor=d4a843&logo=ros&logoColor=0d1017)](https://navigation.ros.org/)
-[![MQTT](https://img.shields.io/badge/MQTT-WEBSOCKETS%20HUD-0d1017?style=for-the-badge&labelColor=d4a843&logo=eclipsemosquitto&logoColor=0d1017)](https://mosquitto.org/)
+[![ROS 2](https://img.shields.io/badge/ROS%202-HUMBLE%20%7C%20JAZZY-0b0d14?style=for-the-badge&labelColor=f97316&logo=ros&logoColor=0b0d14)](https://docs.ros.org/en/humble/)
+[![PyTorch](https://img.shields.io/badge/PYTORCH-FLAME%20CNN-0b0d14?style=for-the-badge&labelColor=f97316&logo=pytorch&logoColor=0b0d14)](https://pytorch.org/)
+[![TensorFlow](https://img.shields.io/badge/TENSORFLOW-LIFE%20DETECTION-0b0d14?style=for-the-badge&labelColor=f97316&logo=tensorflow&logoColor=0b0d14)](https://www.tensorflow.org/)
+[![Nav2](https://img.shields.io/badge/NAV2-SLAM%20%26%20AUTONOMY-0b0d14?style=for-the-badge&labelColor=f97316&logo=ros&logoColor=0b0d14)](https://navigation.ros.org/)
+[![MQTT](https://img.shields.io/badge/MQTT-WEBSOCKETS%20HUD-0b0d14?style=for-the-badge&labelColor=f97316&logo=eclipsemosquitto&logoColor=0b0d14)](https://mosquitto.org/)
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg?v=3" />
-  <img alt="Autonomous AI fire-seeking, hazard assessment, and precision suppression mobile robot" src="./.github/assets/plaque-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/plaque-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/plaque-light.svg?v=5" />
+  <img alt="Autonomous AI fire-seeking, hazard assessment, and precision suppression mobile robot" src="./.github/assets/plaque-dark.svg?v=5" width="100%" />
 </picture>
 
 <p>
@@ -38,9 +38,9 @@
 
 <a id="overview"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-overview-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-overview-light.svg?v=3" />
-  <img alt="I · Overview" src="./.github/assets/sec-overview-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-overview-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-overview-light.svg?v=5" />
+  <img alt="I · Overview" src="./.github/assets/sec-overview-dark.svg?v=5" width="100%" />
 </picture>
 
 <p align="center">
@@ -59,9 +59,9 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
 
 <a id="demo"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-demo-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-demo-light.svg?v=3" />
-  <img alt="II · Mission Demonstration" src="./.github/assets/sec-demo-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-demo-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-demo-light.svg?v=5" />
+  <img alt="II · Mission Demonstration" src="./.github/assets/sec-demo-dark.svg?v=5" width="100%" />
 </picture>
 
 <p align="center">
@@ -82,9 +82,9 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
 
 <a id="capabilities"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-capabilities-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-capabilities-light.svg?v=3" />
-  <img alt="III · Key Capabilities" src="./.github/assets/sec-capabilities-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-capabilities-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-capabilities-light.svg?v=5" />
+  <img alt="III · Key Capabilities" src="./.github/assets/sec-capabilities-dark.svg?v=5" width="100%" />
 </picture>
 
 ### 🔥 AI Fire & Flame Seeking
@@ -115,9 +115,9 @@ Combining an off-board **AI Perception Engine**, an on-board **ROS 2 Navigation 
 
 <a id="architecture"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-architecture-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-architecture-light.svg?v=3" />
-  <img alt="IV · System Architecture" src="./.github/assets/sec-architecture-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-architecture-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-architecture-light.svg?v=5" />
+  <img alt="IV · System Architecture" src="./.github/assets/sec-architecture-dark.svg?v=5" width="100%" />
 </picture>
 
 ```mermaid
@@ -153,9 +153,9 @@ flowchart LR
 
 <a id="specs"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-specs-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-specs-light.svg?v=3" />
-  <img alt="V · Technical Specifications & Workflow" src="./.github/assets/sec-specs-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-specs-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-specs-light.svg?v=5" />
+  <img alt="V · Technical Specifications & Workflow" src="./.github/assets/sec-specs-dark.svg?v=5" width="100%" />
 </picture>
 
 | Parameter | Specification |
@@ -192,9 +192,9 @@ flowchart LR
 
 <a id="quickstart"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-quickstart-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-quickstart-light.svg?v=3" />
-  <img alt="VI · Quickstart Guide" src="./.github/assets/sec-quickstart-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-quickstart-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-quickstart-light.svg?v=5" />
+  <img alt="VI · Quickstart Guide" src="./.github/assets/sec-quickstart-dark.svg?v=5" width="100%" />
 </picture>
 
 ### 1. Build Edge Workspace (Raspberry Pi 4)
@@ -283,9 +283,9 @@ python Vision.py
 
 <a id="docs"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-docs-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-docs-light.svg?v=3" />
-  <img alt="VII · Technical Documentation" src="./.github/assets/sec-docs-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-docs-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-docs-light.svg?v=5" />
+  <img alt="VII · Technical Documentation" src="./.github/assets/sec-docs-dark.svg?v=5" width="100%" />
 </picture>
 
 For deep architectural analyses, math models, and hardware references, explore the dedicated documentation modules:
@@ -307,9 +307,9 @@ For deep architectural analyses, math models, and hardware references, explore t
 
 <a id="team"></a>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-team-dark.svg?v=3" />
-  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-team-light.svg?v=3" />
-  <img alt="VIII · Project Team & Acknowledgments" src="./.github/assets/sec-team-dark.svg?v=3" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/sec-team-dark.svg?v=5" />
+  <source media="(prefers-color-scheme: light)" srcset="./.github/assets/sec-team-light.svg?v=5" />
+  <img alt="VIII · Project Team & Acknowledgments" src="./.github/assets/sec-team-dark.svg?v=5" width="100%" />
 </picture>
 
 Developed as the Senior Graduation Capstone Project (**IRFFLD — Intelligent Robot for Fire Fighting and Life Detection**) at **King Salman International University (KSIU)**.
@@ -326,9 +326,9 @@ Developed as the Senior Graduation Capstone Project (**IRFFLD — Intelligent Ro
 <div align="center">
 
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=4" />
-    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=4" />
-    <img alt="Crafted in Egypt" src="./.github/assets/footer-dark.svg?v=4" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/footer-dark.svg?v=5" />
+    <source media="(prefers-color-scheme: light)" srcset="./.github/assets/footer-light.svg?v=5" />
+    <img alt="Crafted in Egypt" src="./.github/assets/footer-dark.svg?v=5" width="100%" />
   </picture>
 
 </div>
