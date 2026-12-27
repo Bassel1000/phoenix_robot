@@ -329,8 +329,6 @@ Developed as the Senior Graduation Capstone Project (**IRFFLD — Intelligent Ro
     <source media="(prefers-color-scheme: light)" srcset="./assets/bennu_robotics_logo_light.svg" />
     <img alt="Bennu Robotics" src="./assets/bennu_robotics_logo_dark.svg" width="210" />
   </picture>
-  <br />
-  <sub><b>Bennu Robotics</b> — Autonomous Emergency &amp; Field Robotics Concept</sub>
 </div>
 
 <br />
